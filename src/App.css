@@ -1,0 +1,20 @@
+ul{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+li{
+  width: 350px;
+  font-family: Arial, Helvetica, sans-serif;
+  list-style-type: none;
+  border: 1px solid #28A745;
+  border-radius: 10px;
+}
+li>div{   
+  padding: 20px;  
+}
+.header{
+  border-radius: 10px 10px 0 0;
+  color: white;
+  background-color: #28A745;
+}
